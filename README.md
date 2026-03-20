@@ -57,6 +57,8 @@ The dataset is highly imbalanced, making it suitable for anomaly detection techn
 1. Install required libraries:
 ```bash
 pip install pyod pandas numpy scikit-learn matplotlib tensorflow
+```
 
 2. Run the python script
+```bash
    python fraud_detection_autoencoder.py
