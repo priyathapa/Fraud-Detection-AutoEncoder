@@ -16,9 +16,8 @@ It contains transactions labeled as:
 
 The dataset is highly imbalanced, making it suitable for anomaly detection techniques.
 
----
 
-## ⚙️ Technologies Used
+##  Technologies Used
 - Python
 - PyOD (AutoEncoder)
 - Pandas
@@ -26,7 +25,6 @@ The dataset is highly imbalanced, making it suitable for anomaly detection techn
 - Scikit-learn
 - Matplotlib
 
----
 
 ##  Methodology
 1. **Data Loading**
@@ -48,16 +46,17 @@ The dataset is highly imbalanced, making it suitable for anomaly detection techn
 5. **Visualization**
    - Histogram of outlier scores
 
----
 
 ##  Results
 - The model achieved a high ROC-AUC score (~0.96)
 - Most normal transactions were correctly identified
 - Fraud detection recall was strong, though precision was lower due to class imbalance
 
----
 
 ##  How to Run
 1. Install required libraries:
 ```bash
 pip install pyod pandas numpy scikit-learn matplotlib tensorflow
+
+2. Run the python script
+   python fraud_detection_autoencoder.py
